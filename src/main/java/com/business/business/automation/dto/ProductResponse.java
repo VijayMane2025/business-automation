@@ -1,6 +1,5 @@
+
 package com.business.business.automation.dto;
-
-
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
@@ -44,4 +43,3 @@ public class ProductResponse {
     public String getStatus() { return status; }
     public LocalDateTime getCreatedAt() { return createdAt; }
 }
-
