@@ -36,14 +36,8 @@ public class Payment {
     @Column(nullable = false, precision = 12, scale = 2)
     private BigDecimal amount;
 
-    @Column(nullable = false, length = 10)
-    private String currency = "INR";
-
     @Column(name = "payment_status", nullable = false)
     private String paymentStatus = "CREATED";
-
-    @Column(name = "failure_reason")
-    private String failureReason;
 
     @Column(name = "payment_date")
     private LocalDateTime paymentDate;
@@ -129,28 +123,12 @@ public class Payment {
         this.amount = amount;
     }
 
-    public String getCurrency() {
-        return currency;
-    }
-
-    public void setCurrency(String currency) {
-        this.currency = currency;
-    }
-
     public String getPaymentStatus() {
         return paymentStatus;
     }
 
     public void setPaymentStatus(String paymentStatus) {
         this.paymentStatus = paymentStatus;
-    }
-
-    public String getFailureReason() {
-        return failureReason;
-    }
-
-    public void setFailureReason(String failureReason) {
-        this.failureReason = failureReason;
     }
 
     public LocalDateTime getPaymentDate() {
