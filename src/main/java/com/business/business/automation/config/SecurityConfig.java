@@ -1,3 +1,4 @@
+
 package com.business.business.automation.config;
 
 import org.springframework.context.annotation.Bean;
@@ -16,10 +17,14 @@ public class SecurityConfig {
         http
             .csrf(csrf -> csrf.disable())
             .authorizeHttpRequests(auth -> auth
-                .anyRequest().permitAll()
+                .requestMatchers(
+                    org.springframework.http.HttpMethod.GET,
+                    "/api/sellers",
+                    "/api/sellers/**"
+                ).permitAll()
+                .anyRequest().authenticated()
             )
-            .httpBasic(Customizer.withDefaults())
-            .formLogin(form -> form.disable());
+            .httpBasic(Customizer.withDefaults());
 
         return http.build();
     }

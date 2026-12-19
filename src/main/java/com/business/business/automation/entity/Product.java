@@ -1,9 +1,9 @@
+
 package com.business.business.automation.entity;
 
+import jakarta.persistence.*;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
-
-import jakarta.persistence.*;
 
 @Entity
 @Table(name = "products")
@@ -45,76 +45,70 @@ public class Product {
         }
     }
 
-	public Long getId() {
-		return id;
-	}
+    public Product() {
+    }
 
-	public void setId(Long id) {
-		this.id = id;
-	}
+    public Long getId() {
+        return id;
+    }
 
-	public Seller getSeller() {
-		return seller;
-	}
+    public Seller getSeller() {
+        return seller;
+    }
 
-	public void setSeller(Seller seller) {
-		this.seller = seller;
-	}
+    public void setSeller(Seller seller) {
+        this.seller = seller;
+    }
 
-	public String getProductName() {
-		return productName;
-	}
+    public String getProductName() {
+        return productName;
+    }
 
-	public void setProductName(String productName) {
-		this.productName = productName;
-	}
+    public void setProductName(String productName) {
+        this.productName = productName;
+    }
 
-	public String getProductLink() {
-		return productLink;
-	}
+    public String getProductLink() {
+        return productLink;
+    }
 
-	public void setProductLink(String productLink) {
-		this.productLink = productLink;
-	}
+    public void setProductLink(String productLink) {
+        this.productLink = productLink;
+    }
 
-	public String getProductImage() {
-		return productImage;
-	}
+    public String getProductImage() {
+        return productImage;
+    }
 
-	public void setProductImage(String productImage) {
-		this.productImage = productImage;
-	}
+    public void setProductImage(String productImage) {
+        this.productImage = productImage;
+    }
 
-	public BigDecimal getListedPrice() {
-		return listedPrice;
-	}
+    public BigDecimal getListedPrice() {
+        return listedPrice;
+    }
 
-	public void setListedPrice(BigDecimal listedPrice) {
-		this.listedPrice = listedPrice;
-	}
+    public void setListedPrice(BigDecimal listedPrice) {
+        this.listedPrice = listedPrice;
+    }
 
-	public BigDecimal getOfferPrice() {
-		return offerPrice;
-	}
+    public BigDecimal getOfferPrice() {
+        return offerPrice;
+    }
 
-	public void setOfferPrice(BigDecimal offerPrice) {
-		this.offerPrice = offerPrice;
-	}
+    public void setOfferPrice(BigDecimal offerPrice) {
+        this.offerPrice = offerPrice;
+    }
 
-	public String getStatus() {
-		return status;
-	}
+    public String getStatus() {
+        return status;
+    }
 
-	public void setStatus(String status) {
-		this.status = status;
-	}
+    public void setStatus(String status) {
+        this.status = status;
+    }
 
-	public LocalDateTime getCreatedAt() {
-		return createdAt;
-	}
-
-	public void setCreatedAt(LocalDateTime createdAt) {
-		this.createdAt = createdAt;
-	}
-
+    public LocalDateTime getCreatedAt() {
+        return createdAt;
+    }
 }
